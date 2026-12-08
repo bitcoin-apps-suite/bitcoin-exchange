@@ -2,6 +2,7 @@
 
 import React from 'react';
 import './marketing.css';
+import { Amendments } from '@/components/Amendments';
 
 const MarketingPage: React.FC = () => {
   return (
@@ -201,54 +202,10 @@ const MarketingPage: React.FC = () => {
         </div>
       </section>
 
-      {/* Testimonials Section */}
+      {/* Testimonials removed 8 Dec 2026, see Amendments */}
       <section className="testimonials-section">
         <div className="section-container">
-          <h2 className="section-title">TRUSTED BY INNOVATORS</h2>
-          
-          <div className="testimonials-grid">
-            <div className="testimonial">
-              <div className="testimonial-content">
-                "Bitcoin Exchange represents the future of decentralized trading. 
-                Finally, an exchange that operates at the speed of the blockchain itself."
-              </div>
-              <div className="testimonial-author">
-                <div className="author-avatar"></div>
-                <div className="author-info">
-                  <div className="author-name">Dr. Craig Wright</div>
-                  <div className="author-title">Creator of Bitcoin</div>
-                </div>
-              </div>
-            </div>
-            
-            <div className="testimonial">
-              <div className="testimonial-content">
-                "The ability to trade computational resources as liquid assets has revolutionized 
-                how we approach infrastructure scaling."
-              </div>
-              <div className="testimonial-author">
-                <div className="author-avatar"></div>
-                <div className="author-info">
-                  <div className="author-name">Maria Santos</div>
-                  <div className="author-title">CTO, TechFlow Ventures</div>
-                </div>
-              </div>
-            </div>
-            
-            <div className="testimonial">
-              <div className="testimonial-content">
-                "Cross-exchange arbitrage opportunities and instant settlement make this 
-                the most efficient trading platform I've ever used."
-              </div>
-              <div className="testimonial-author">
-                <div className="author-avatar"></div>
-                <div className="author-info">
-                  <div className="author-name">Alex Chen</div>
-                  <div className="author-title">Founder, Quantum Trading</div>
-                </div>
-              </div>
-            </div>
-          </div>
+          <Amendments items={['example success stories removed. They were illustrations, not real users.']} />
         </div>
       </section>
 
