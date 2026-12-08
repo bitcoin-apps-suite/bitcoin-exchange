@@ -3,7 +3,7 @@
 import React from 'react';
 import '../marketing.css';
 import './dark.css';
-import { Amendments } from '@/components/Amendments';
+import { Amendments, AmendmentMark, AMENDMENT_TEXT } from '@/components/Amendments';
 
 const DarkMarketingPage: React.FC = () => {
   return (
@@ -195,8 +195,8 @@ const DarkMarketingPage: React.FC = () => {
               </div>
               <h3 className="feature-title">COMPOSITE ORDERS</h3>
               <p className="feature-description">
-                Bundle multiple token purchases for complex workflows. 
-                Buy $bVideo + $bArt + compute resources in one transaction.
+                <del>Bundle multiple token purchases for complex workflows. 
+                Buy $bVideo + $bArt + compute resources in one transaction.</del> <AmendmentMark n={2} />
               </p>
             </div>
           </div>
@@ -206,7 +206,7 @@ const DarkMarketingPage: React.FC = () => {
       {/* Testimonials removed 8 Dec 2026, see Amendments */}
       <section className="testimonials-section">
         <div className="section-container">
-          <Amendments items={['example success stories removed. They were illustrations, not real users.']} />
+          <Amendments items={['example success stories removed. They were illustrations, not real users.', AMENDMENT_TEXT.noOffer]} />
         </div>
       </section>
 
