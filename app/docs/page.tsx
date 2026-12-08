@@ -6,6 +6,7 @@ import TaskBar from '../../components/TaskBar'
 import DevSidebar from '../../components/DevSidebar'
 import DockManager from '../../components/DockManager'
 import Footer from '../../components/Footer'
+import { Amendments, AmendmentMark, AMENDMENT_TEXT } from '../../components/Amendments';
 
 export default function DocsPage() {
   const [isDevSidebarCollapsed, setIsDevSidebarCollapsed] = useState(false)
@@ -83,7 +84,8 @@ export default function DocsPage() {
             {/* Main Content */}
             <div className="lg:col-span-3">
               <div className="prose prose-invert max-w-none">
-                
+                <Amendments items={[AMENDMENT_TEXT.noDividends, AMENDMENT_TEXT.noOffer, AMENDMENT_TEXT.noTrading]} />
+
                 {activeSection === 'getting-started' && (
                   <div>
                     <h2 className="text-2xl font-light mb-6 text-green-500">Getting Started</h2>
@@ -136,11 +138,11 @@ export default function DocsPage() {
                           <div>
                             <h4 className="text-lg font-normal mb-2 text-green-400">Exchange Tokens</h4>
                             <p className="text-gray-300 text-sm mb-2">
-                              Trade equity in major exchanges as liquid tokens.
+                              <del>Trade equity in major exchanges as liquid tokens.</del> <AmendmentMark n={1} /> <AmendmentMark n={3} />
                             </p>
                             <ul className="text-sm text-gray-400 space-y-1">
                               <li>• $BINANCE - Binance exchange token</li>
-                              <li>• $COINBASE - Coinbase equity token</li>
+                              <li>• <del>$COINBASE - Coinbase equity token</del> <AmendmentMark n={1} /></li>
                               <li>• $KRAKEN - Kraken platform token</li>
                             </ul>
                           </div>
@@ -213,7 +215,7 @@ export default function DocsPage() {
                           <div>
                             <h4 className="font-normal text-green-400 mb-2">Portfolio Tokenization</h4>
                             <p className="text-sm text-gray-300 mb-2">
-                              Convert your portfolio into tradeable tokens that others can invest in.
+                              <del>Convert your portfolio into tradeable tokens that others can invest in.</del> <AmendmentMark n={2} /> <AmendmentMark n={3} />
                             </p>
                           </div>
                         </div>
